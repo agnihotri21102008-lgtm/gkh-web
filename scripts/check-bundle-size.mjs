@@ -19,7 +19,9 @@ function collectFiles(dir, ext) {
 
 function measureRouteJsGz(htmlPath) {
   const html = fs.readFileSync(htmlPath, "utf-8");
-  const scripts = [...html.matchAll(/src="([^"]*\/_next\/static\/[^"]+\.js)"/g)].map((m) => m[1]);
+  const scripts = [...html.matchAll(/<script\b([^>]*)src="([^"]*\/_next\/static\/[^"]+\.js)"([^>]*)>/gi)]
+    .filter((m) => !/nomodule/i.test(m[1] + m[3]))
+    .map((m) => m[2]);
   const seen = new Set();
   let totalGz = 0;
   for (const src of scripts) {
