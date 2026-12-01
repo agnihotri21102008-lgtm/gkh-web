@@ -1,0 +1,43 @@
+{
+  "name": "gkh-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gaon Ka Hisaab - Hindi-first rural employment transparency PWA",
+  "scripts": {
+    "dev": "next dev",
+    "sync-data": "node scripts/sync-data.mjs",
+    "build-stats": "node scripts/build-stats.mjs",
+    "build-sitemap": "node scripts/build-sitemap-index.mjs",
+    "prebuild": "node scripts/sync-data.mjs && node scripts/build-stats.mjs",
+    "build": "next build && node scripts/build-sitemap-index.mjs",
+    "check-bundle": "node scripts/check-bundle-size.mjs",
+    "lint": "eslint .",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css,json,md}\" \"scripts/**/*.mjs\"",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "fuse.js": "^7.0.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@playwright/test": "^1.49.1",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.1",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "^15.1.0",
+    "jsdom": "^25.0.1",
+    "prettier": "^3.4.2",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.17.0",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "jobCard": {
+    "term": "Job Card / Rozgar Guarantee Card",
+    "short": "Household work-entitlement passbook issued by the Gram Panchayat.",
+    "detail": "Every registered rural household gets one card listing adult members eligible for guaranteed wage employment and days worked.",
+    "example": "Example: If 2 adults in one home work, both are recorded under the same household card."
+  },
+  "persondays": {
+    "term": "Persondays",
+    "short": "Total work-days generated across all workers combined.",
+    "detail": "One person working for one day equals one personday. It measures total employment volume in the panchayat.",
+    "example": "Example: 10 workers working 15 days equals 150 persondays."
+  },
+  "guaranteedDays": {
+    "term": "100 / 125 Day Guarantee",
+    "short": "Annual guaranteed employment days per rural household.",
+    "detail": "Under MGNREGA (up to 30 June 2026) households were guaranteed 100 days/year. From 1 July 2026 under VB-G RAM G, the guarantee is 125 days/year.",
+    "example": "Example: Completing 125 days in the post-July regime counts toward full-guarantee completion."
+  },
+  "wageVsMaterial": {
+    "term": "Wages vs Material Split",
+    "short": "Share paid directly to workers versus construction materials.",
+    "detail": "Total expenditure is split between unskilled/semi-skilled wages and materials such as cement, stone, or pipes.",
+    "example": "Example: Out of ₹10 Lakh spent, ₹7 Lakh went to wages and ₹3 Lakh to materials."
+  },
+  "paymentsOnTime": {
+    "term": "Payments Within 15 Days",
+    "short": "Share of wage pay orders generated within 15 days of work.",
+    "detail": "By rule, wages must be processed within 15 days of muster roll closure. Higher percentages mean fewer delays.",
+    "example": "Example: 100% means every FTO pay order in this period was generated within 15 days."
+  },
+  "musterRoll": {
+    "term": "Muster Roll",
+    "short": "Official attendance register kept at each public worksite.",
+    "detail": "Daily attendance is recorded on the muster roll (including mobile attendance under NMMS) and determines wages owed.",
+    "example": "Example: Once a weekly muster roll closes, wage payment generation begins."
+  },
+  "pendingWages": {
+    "term": "Pending / Delayed Wages",
+    "short": "Wages delayed beyond the statutory payment window.",
+    "detail": "Captured from the official Delayed Payment report when transaction amounts exceed normal processing timelines.",
+    "example": "Example: ₹0.25 Lakh indicates ₹25,000 in delayed wage transactions."
+  },
+  "dataMissing": {
+    "term": "Data Not Available",
+    "short": "Not published at Gram Panchayat level on the official portal.",
+    "detail": "Missing fields or in-flight scheme migration records are never shown as 0 so incomplete data is never misread as zero activity.",
+    "example": "Example: Panchayat-level normative funds are not reported in At-a-Glance, so the card shows 'Data not available'."
+  }
+}

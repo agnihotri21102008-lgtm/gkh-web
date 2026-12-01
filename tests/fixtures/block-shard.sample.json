@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "block": { "lgd": "7382", "nameHi": "अजमेर ग्रामीण", "nameEn": "Ajmer Rural" },
+  "district": { "lgd": "86", "nameHi": "अजमेर", "nameEn": "Ajmer" },
+  "state": { "lgd": "8", "nameHi": "राजस्थान", "nameEn": "Rajasthan" },
+  "generatedAt": "2026-12-01T18:00:00+05:30",
+  "panchayats": [
+    {
+      "lgd": "293961",
+      "nameHi": "बांसेली",
+      "nameEn": "Banseli",
+      "sourceIds": { "vbgramg": "2721006213", "nrega": "2721006213" },
+      "years": [
+        {
+          "fy": "2026-27",
+          "periods": [
+            {
+              "scheme": "MGNREGA",
+              "from": "2026-04-01",
+              "to": "2026-06-30",
+              "guaranteedDays": 100,
+              "asOf": "2026-12-01",
+              "metrics": {
+                "fundsAvailableLakh": { "v": null, "state": "missing" },
+                "expenditureLakh": { "v": 9.59, "state": "ok" },
+                "wageExpLakh": { "v": 4.65, "state": "ok" },
+                "materialExpLakh": { "v": 4.94, "state": "ok" },
+                "jobCardHouseholds": { "v": 1469, "state": "ok" },
+                "activeWorkers": { "v": 641, "state": "ok" },
+                "householdsWorked": { "v": 133, "state": "ok" },
+                "persondays": { "v": 2580, "state": "ok" },
+                "avgDaysPerHousehold": { "v": 19.4, "state": "ok" },
+                "householdsCompletedGuarantee": { "v": 0, "state": "ok" },
+                "paymentsOnTimePct": { "v": 100, "state": "ok" },
+                "pendingWagesLakh": { "v": null, "state": "missing" }
+              }
+            },
+            {
+              "scheme": "VBGRAMG",
+              "from": "2026-07-01",
+              "to": "2026-12-01",
+              "guaranteedDays": 125,
+              "asOf": "2026-12-01",
+              "metrics": {
+                "fundsAvailableLakh": { "v": null, "state": "missing" },
+                "expenditureLakh": { "v": 2.11, "state": "ok" },
+                "wageExpLakh": { "v": 2.11, "state": "ok" },
+                "materialExpLakh": { "v": 0, "state": "ok" },
+                "jobCardHouseholds": { "v": 1469, "state": "ok" },
+                "activeWorkers": { "v": 642, "state": "ok" },
+                "householdsWorked": { "v": 49, "state": "ok" },
+                "persondays": { "v": 872, "state": "ok" },
+                "avgDaysPerHousehold": { "v": 17.8, "state": "ok" },
+                "householdsCompletedGuarantee": { "v": 0, "state": "ok" },
+                "paymentsOnTimePct": { "v": 100, "state": "ok" },
+                "pendingWagesLakh": { "v": null, "state": "missing" }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

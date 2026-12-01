@@ -1,0 +1,68 @@
+{
+  "siteName": "Gaon Ka Hisaab",
+  "tagline": "Simple village-level summary of rural employment & spending",
+  "nav": {
+    "home": "Home",
+    "glossary": "Glossary",
+    "methodology": "Methodology",
+    "sources": "Data sources",
+    "about": "About",
+    "privacy": "Privacy",
+    "contact": "Contact"
+  },
+  "disclaimer": "This is an independent civic website, not a government website. Data is sourced from official portals.",
+  "picker": {
+    "title": "Find your Gram Panchayat",
+    "subtitle": "Search by panchayat name or select State, District, Block, and Gram Panchayat below.",
+    "searchLabel": "Search panchayat name",
+    "searchPlaceholder": "e.g. Banseli, Ajaysar, Kekri...",
+    "state": "State",
+    "district": "District",
+    "block": "Block",
+    "panchayat": "Gram Panchayat",
+    "selectOption": "Select...",
+    "openDashboard": "View Hisaab",
+    "recentTitle": "Recently viewed panchayats",
+    "noResults": "No matching panchayat found."
+  },
+  "dashboard": {
+    "backToPicker": "Choose another panchayat",
+    "dataChip": "Data: {date} · Official portal",
+    "fyLabel": "Financial Year",
+    "eraBanner": "Scheme changed on 1 July 2026: MGNREGA (100 days) -> VB-G RAM G (125 days). Both periods are shown separately.",
+    "transitionNotice": "Data migration into the new system is still underway, so some figures may be partial.",
+    "emptyState": "Data for this financial year has not arrived yet.",
+    "combinedSummary": "Combined FY 2026-27 (April 2026 onward)",
+    "legacyLabel": "MGNREGA (Apr–Jun 2026)",
+    "vbgramgLabel": "VB-G RAM G (from 1 Jul 2026)",
+    "missingText": "Data not available",
+    "dataSaverLabel": "Data-saver mode (numbers only)",
+    "readAloud": "Listen",
+    "stopReading": "Stop",
+    "trendTitle": "Five-year trend",
+    "showTable": "View table",
+    "showChart": "View chart",
+    "compareTitle": "Block & District Comparison",
+    "worksTeaserTitle": "List of Works",
+    "worksUnavailable": "Work-by-work list is currently not exposed without login/captcha on the official portal for this block.",
+    "sourceFooter": "Source and methodology"
+  },
+  "dataStates": {
+    "ok": "Current",
+    "partial": "Partial data",
+    "missing": "Not available",
+    "stale": "Stale (30+ days)"
+  },
+  "share": {
+    "button": "Share on WhatsApp",
+    "preparing": "Preparing card...",
+    "title": "Share card ready",
+    "download": "Download image (PNG)",
+    "copyLink": "Copy link",
+    "copied": "Link copied!"
+  },
+  "pwa": {
+    "offlineChip": "Offline · showing saved panchayat data",
+    "installButton": "Save as App"
+  }
+}
