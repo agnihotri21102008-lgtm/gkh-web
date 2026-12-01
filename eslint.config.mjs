@@ -3,7 +3,7 @@ import tseslint from "typescript-eslint";
 
 export default tseslint.config(
   {
-    ignores: [".next/**", "out/**", "android/**", "node_modules/**", "coverage/**"],
+    ignores: [".next/**", "out/**", "android/**", "node_modules/**", "coverage/**", "next-env.d.ts"],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
